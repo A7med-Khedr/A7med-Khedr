@@ -1,16 +1,10 @@
-<div align="center">
+<img src="assets/header.svg" width="100%" alt="Ahmed Khedr, Mid-Level Angular Developer. Multi-tenant SaaS platforms and ERP systems with modern Angular, TypeScript and Nx."/>
 
-# Ahmed Khedr
-
-### Mid-Level Angular Developer
-
-Building multi-tenant SaaS platforms and ERP systems with modern Angular, TypeScript and Nx.
-
-<a href="https://ahmed-khedr-portfoolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-DD0031?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/a7med-khedr/"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:ahmedkhedr018@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div>
+<p align="center">
+  <a href="https://ahmed-khedr-portfoolio.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/a7med-khedr/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"/></a>
+  <a href="mailto:ahmedkhedr018@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"/></a>
+</p>
 
 ## About
 
