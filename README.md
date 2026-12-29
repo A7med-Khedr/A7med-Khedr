@@ -6,52 +6,42 @@
   <a href="mailto:ahmedkhedr018@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"/></a>
 </p>
 
-## About
+### About
 
-- Angular developer at **Zikola**, shipping SaaS apps for client companies
-- Work daily with **Signals, Signal Forms, rxResource, Zoneless and SSR**
-- Focused on **RBAC**, **Arabic/English (RTL/LTR)** interfaces, **WCAG AA** accessibility and web performance
-- Use **AI-assisted development** with agent rules and reusable skills
-- B.Sc. in Computer Science, Tanta University
+Angular developer at **Zikola**, shipping SaaS apps for client companies. I work daily with Signals, Signal Forms, rxResource, Zoneless and SSR, and care about RBAC, Arabic/English (RTL/LTR) interfaces, WCAG AA accessibility and web performance. B.Sc. in Computer Science, Tanta University.
 
-## Featured Work
-
-| Project | What I built |
-|:--|:--|
-| **Sanad** | Law-office SaaS with **11 features**, built as the sole frontend developer |
-| **ERP** | **3 complete modules** covering **20+ business domains**, in an Nx monorepo with micro-frontends |
-| **E-commerce themes** | Production stores on **Salla**, **Zid** and **Shopify** |
-
-## Tech Stack
+### Featured Work
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,html,css,sass,tailwind,bootstrap,firebase,vitest,vite,git,github,vercel,vscode&perline=8" alt="Angular, TypeScript, JavaScript, RxJS, HTML, CSS, Sass, Tailwind, Bootstrap, Firebase, Vitest, Vite, Git, GitHub, Vercel, VS Code"/>
+  <img src="assets/work-sanad.svg" width="276" alt="Sanad: law-office SaaS with 11 features, built as the sole frontend developer"/>
+  <img src="assets/work-erp.svg" width="276" alt="ERP: 3 complete modules covering 20+ business domains, with Angular and Nx"/>
+  <img src="assets/work-themes.svg" width="276" alt="Store themes: production stores on Salla, Zid and Shopify"/>
 </p>
 
-| Area | Skills |
-|:--|:--|
-| **Angular** | Signals · Signal Forms · Reactive Forms · rxResource · RxJS · SSR · Zoneless · CDK |
-| **Architecture** | Nx Monorepo · Native Federation · Multi-Tenant SaaS · Facade Pattern · RBAC · REST APIs · i18n & RTL |
-| **Libraries** | Transloco · Highcharts · FullCalendar · Firebase Cloud Messaging |
-| **Quality** | Code Review · Vitest · ESLint · WCAG 2.2 AA · Web Performance · SEO · SOLID |
-| **AI tools** | Claude Code · Cursor · Codex · Antigravity |
+### Tech Stack
 
-## Experience
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,html,css,sass,tailwind,bootstrap,firebase,vitest,vite,git,github&perline=14" alt="Angular, TypeScript, JavaScript, RxJS, HTML, CSS, Sass, Tailwind, Bootstrap, Firebase, Vitest, Vite, Git, GitHub"/>
+</p>
 
-**Frontend Developer (Angular)** · Zikola · _08/2025 – Present_<br>
-Build and ship Angular SaaS apps for client companies, with a focus on architecture, coding standards and code review.
+<p align="center">
+  <img src="assets/stack-angular.svg" width="416" alt="Angular: Signals, Signal Forms, Reactive Forms, rxResource, RxJS, SSR, Zoneless, CDK"/>
+  <img src="assets/stack-architecture.svg" width="416" alt="Architecture: Nx Monorepo, Native Federation, Multi-Tenant, Facade Pattern, RBAC, REST APIs, i18n and RTL"/>
+  <img src="assets/stack-tools.svg" width="416" alt="Libraries and AI tools: Transloco, Highcharts, FullCalendar, FCM, Claude Code, Cursor, Codex, Antigravity"/>
+  <img src="assets/stack-quality.svg" width="416" alt="Quality: Code Review, Vitest, ESLint, WCAG 2.2 AA, Web Performance, SEO, SOLID"/>
+</p>
 
-**Frontend Developer (E-commerce Themes)** · Azzrk · _08/2024 – 08/2025_<br>
-Primary debugger for live production stores; delivered stores on Salla, Zid and Shopify with Tailwind, Bootstrap, jQuery and Twig.
+### Experience
 
-## Activity
+<p align="center">
+  <img src="assets/exp-zikola.svg" width="416" alt="Frontend Developer (Angular) at Zikola, 08/2025 to present"/>
+  <img src="assets/exp-azzrk.svg" width="416" alt="Frontend Developer (E-commerce Themes) at Azzrk, 08/2024 to 08/2025"/>
+</p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=A7med-Khedr&hide_border=true&background=00000000&ring=DD0031&fire=DD0031&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D"/>
-    <img src="https://streak-stats.demolab.com?user=A7med-Khedr&hide_border=true&background=00000000&ring=DD0031&fire=DD0031&currStreakLabel=1F2328&sideLabels=1F2328&currStreakNum=1F2328&sideNums=1F2328&dates=59636E&stroke=D1D9E0" alt="GitHub streak"/>
-  </picture>
+### Activity
 
-Open to Angular and frontend opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/a7med-khedr/) or by [email](mailto:ahmedkhedr018@gmail.com).
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=A7med-Khedr&card_width=836&border_radius=14&background=0D1117&border=30363D&ring=DD0031&fire=FF6B8B&currStreakLabel=FFFFFF&sideLabels=D1D7E0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" width="836" alt="GitHub streak"/>
+</p>
 
-</div>
+<p align="center">Open to Angular and frontend opportunities. Reach me on <a href="https://www.linkedin.com/in/a7med-khedr/">LinkedIn</a> or by <a href="mailto:ahmedkhedr018@gmail.com">email</a>.</p>
